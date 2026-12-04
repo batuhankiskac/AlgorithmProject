@@ -19,7 +19,7 @@ Instances:
 | Deliverable | File |
 |---|---|
 | Final report | [`report.pdf`](report.pdf) |
-| Presentation slides (speaker notes included) | [`slides.pptx`](slides.pptx) |
+| Presentation slides | [`slides.pptx`](slides.pptx) |
 | Raw results of all runs (CSV) | [`results/runs.csv`](results/runs.csv) (one row per run: instance, algorithm, seed, cost, gap, runtime, feasibility), [`results/param_study.csv`](results/param_study.csv); summary tables [`results/summary.csv`](results/summary.csv), [`results/stats.csv`](results/stats.csv), [`results/scaling_table.csv`](results/scaling_table.csv) |
 
 Figures, per-run JSON files (routes and convergence history) and logs are not stored; the scripts below regenerate them.
