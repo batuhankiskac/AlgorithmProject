@@ -1,9 +1,0 @@
-{
- "cpu": "Apple M5",
- "cores": "10",
- "perf_cores": "4",
- "memory_gb": 16.0,
- "os": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
- "python": "3.15.2",
- "workers": 4
-}

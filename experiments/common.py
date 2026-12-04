@@ -11,6 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
 FIGURES = ROOT / "figures"
 DATA = ROOT / "data"
+# Outputs are not tracked in git (the report and slides live outside this repo);
+# create them on first use so any script can run in a fresh clone.
+RESULTS.mkdir(exist_ok=True)
+FIGURES.mkdir(exist_ok=True)
 
 BENCHMARKS = ["A-n32-k5", "A-n45-k6", "A-n60-k9", "A-n80-k10"]
 TINY = ["tiny-n7", "tiny-n8", "tiny-n9"]
